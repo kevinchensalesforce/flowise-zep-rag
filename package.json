@@ -8,6 +8,7 @@
     "dotenv": "^16.0.0"
   },
   "scripts": {
+    "start": "npx flowise start",
     "install-deps": "npm install"
   }
 }
