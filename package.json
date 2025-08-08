@@ -1,0 +1,13 @@
+{
+  "name": "flowise-zep-integration",
+  "version": "1.0.0",
+  "description": "Flowise chatflow with Zep Cloud memory integration",
+  "main": "index.js",
+  "dependencies": {
+    "@getzep/zep-cloud": "^1.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "scripts": {
+    "install-deps": "npm install"
+  }
+}
