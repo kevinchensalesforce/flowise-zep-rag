@@ -1,0 +1,68 @@
+timestamp,message
+2025-08-08 06:00:10,[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-7d9bdc4955-nb582_environment-68955dee431e11983a2d882b(30bf7631-17d8-4e1b-a675-24d0aeb9feb0)
+2025-08-08 06:00:23,[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-7d9bdc4955-nb582_environment-68955dee431e11983a2d882b(30bf7631-17d8-4e1b-a675-24d0aeb9feb0)
+2025-08-08 06:00:35,[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-7d9bdc4955-nb582_environment-68955dee431e11983a2d882b(30bf7631-17d8-4e1b-a675-24d0aeb9feb0)
+2025-08-08 06:00:49,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - Pulling: Pulling image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"""
+2025-08-08 06:00:50,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - Pulled: Successfully pulled image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"" in 541ms (541ms including waiting). Image size: 902449087 bytes."
+2025-08-08 06:00:50,[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - Created: Created container: music
+2025-08-08 06:00:50,[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - Started: Started container music
+2025-08-08 06:00:50,npm ERR! code ENOENT
+2025-08-08 06:00:50,npm ERR! syscall open
+2025-08-08 06:00:50,npm ERR! path /data/package.json
+2025-08-08 06:00:50,npm ERR! errno -2
+2025-08-08 06:00:50,"npm ERR! enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/data/package.json'"
+2025-08-08 06:00:50,npm ERR! enoent This is related to npm not being able to find a file.
+2025-08-08 06:00:50,npm ERR! enoent 
+2025-08-08 06:00:50,
+2025-08-08 06:00:50,npm ERR! A complete log of this run can be found in: /root/.npm/_logs/2025-08-08T06_00_50_512Z-debug-0.log
+2025-08-08 06:00:51,[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-7d9bdc4955-nb582_environment-68955dee431e11983a2d882b(30bf7631-17d8-4e1b-a675-24d0aeb9feb0)
+2025-08-08 06:01:04,[Zeabur] Pod/service-689591a86bcbf1a286d44075-7d9bdc4955-nb582 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-7d9bdc4955-nb582_environment-68955dee431e11983a2d882b(30bf7631-17d8-4e1b-a675-24d0aeb9feb0)
+2025-08-08 06:10:34,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Pulling: Pulling image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"""
+2025-08-08 06:10:35,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Pulled: Successfully pulled image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"" in 612ms (612ms including waiting). Image size: 902449087 bytes."
+2025-08-08 06:10:35,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Created: Created container: music
+2025-08-08 06:10:35,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Started: Started container music
+2025-08-08 06:10:36,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Pulling: Pulling image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"""
+2025-08-08 06:10:37,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Pulled: Successfully pulled image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"" in 518ms (518ms including waiting). Image size: 902449087 bytes."
+2025-08-08 06:10:37,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Created: Created container: music
+2025-08-08 06:10:37,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Started: Started container music
+2025-08-08 06:10:37,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-6c499b8659-pcl75_environment-68955dee431e11983a2d882b(242b237f-33b4-421a-81e4-0a770b28e933)
+2025-08-08 06:10:37,npm ERR! code ENOENT
+2025-08-08 06:10:37,npm ERR! syscall open
+2025-08-08 06:10:37,npm ERR! path /data/package.json
+2025-08-08 06:10:37,npm ERR! errno -2
+2025-08-08 06:10:37,"npm ERR! enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/data/package.json'"
+2025-08-08 06:10:37,npm ERR! enoent This is related to npm not being able to find a file.
+2025-08-08 06:10:37,npm ERR! enoent 
+2025-08-08 06:10:37,
+2025-08-08 06:10:37,npm ERR! A complete log of this run can be found in: /root/.npm/_logs/2025-08-08T06_10_37_684Z-debug-0.log
+2025-08-08 06:10:38,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-6c499b8659-pcl75_environment-68955dee431e11983a2d882b(242b237f-33b4-421a-81e4-0a770b28e933)
+2025-08-08 06:10:49,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Pulling: Pulling image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"""
+2025-08-08 06:10:50,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Pulled: Successfully pulled image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"" in 471ms (471ms including waiting). Image size: 902449087 bytes."
+2025-08-08 06:10:50,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Created: Created container: music
+2025-08-08 06:10:50,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Started: Started container music
+2025-08-08 06:10:50,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-6c499b8659-pcl75_environment-68955dee431e11983a2d882b(242b237f-33b4-421a-81e4-0a770b28e933)
+2025-08-08 06:10:50,npm ERR! code ENOENT
+2025-08-08 06:10:50,npm ERR! syscall open
+2025-08-08 06:10:50,npm ERR! path /data/package.json
+2025-08-08 06:10:50,npm ERR! errno -2
+2025-08-08 06:10:50,"npm ERR! enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/data/package.json'"
+2025-08-08 06:10:50,npm ERR! enoent This is related to npm not being able to find a file.
+2025-08-08 06:10:50,npm ERR! enoent 
+2025-08-08 06:10:50,
+2025-08-08 06:10:50,npm ERR! A complete log of this run can be found in: /root/.npm/_logs/2025-08-08T06_10_50_453Z-debug-0.log
+2025-08-08 06:11:05,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-6c499b8659-pcl75_environment-68955dee431e11983a2d882b(242b237f-33b4-421a-81e4-0a770b28e933)
+2025-08-08 06:11:17,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Pulling: Pulling image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"""
+2025-08-08 06:11:18,"[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Pulled: Successfully pulled image ""registry.zeabur.com/e-68955dee431e11983a2d882b/s-689591a86bcbf1a286d44075:d-689591a97c99bb18ecd71708"" in 529ms (529ms including waiting). Image size: 902449087 bytes."
+2025-08-08 06:11:18,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Created: Created container: music
+2025-08-08 06:11:18,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - Started: Started container music
+2025-08-08 06:11:18,npm ERR! code ENOENT
+2025-08-08 06:11:18,npm ERR! syscall open
+2025-08-08 06:11:18,npm ERR! path /data/package.json
+2025-08-08 06:11:18,npm ERR! errno -2
+2025-08-08 06:11:18,"npm ERR! enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/data/package.json'"
+2025-08-08 06:11:18,npm ERR! enoent This is related to npm not being able to find a file.
+2025-08-08 06:11:18,npm ERR! enoent 
+2025-08-08 06:11:18,
+2025-08-08 06:11:18,npm ERR! A complete log of this run can be found in: /root/.npm/_logs/2025-08-08T06_11_18_500Z-debug-0.log
+2025-08-08 06:11:19,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-6c499b8659-pcl75_environment-68955dee431e11983a2d882b(242b237f-33b4-421a-81e4-0a770b28e933)
+2025-08-08 06:11:30,[Zeabur] Pod/service-689591a86bcbf1a286d44075-6c499b8659-pcl75 - BackOff: Back-off restarting failed container music in pod service-689591a86bcbf1a286d44075-6c499b8659-pcl75_environment-68955dee431e11983a2d882b(242b237f-33b4-421a-81e4-0a770b28e933)
