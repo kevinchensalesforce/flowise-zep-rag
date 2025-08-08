@@ -4,7 +4,7 @@
   "description": "Flowise chatflow with Zep Cloud memory integration",
   "main": "index.js",
   "dependencies": {
-    "@getzep/zep-cloud": "^1.0.0",
+    "@getzep/zep-cloud": "^3.1.0",
     "dotenv": "^16.0.0"
   },
   "scripts": {
