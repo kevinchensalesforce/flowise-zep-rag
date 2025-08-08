@@ -10,8 +10,7 @@
     "airtable": "^0.12.0"
   },
   "scripts": {
-    "start": "flowise start",
-    "dev": "flowise start --dev",
-    "build": "npm install"
+    "start": "npx flowise start",
+    "install-deps": "npm install"
   }
 }

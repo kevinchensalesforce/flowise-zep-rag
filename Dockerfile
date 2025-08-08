@@ -1,14 +1,12 @@
-FROM flowiseai/flowise:latest
+FROM flowiseai/flowise:1.4.0
 
-# Copy custom configurations
-COPY . /opt/flowise
+WORKDIR /app
 
-# Set environment variables
-ENV NODE_ENV=production
-ENV PORT=3000
+COPY package*.json ./
+RUN npm install
 
-# Expose port
+COPY . .
+
 EXPOSE 3000
 
-# Use Flowise's built-in start command
-CMD ["npm", "run", "start"]
+CMD ["npm", "start"]
