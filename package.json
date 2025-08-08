@@ -6,10 +6,12 @@
   "dependencies": {
     "@getzep/zep-cloud": "^3.1.0",
     "dotenv": "^16.0.0",
-    "flowise": "1.4.0"
+    "flowise": "1.4.0",
+    "axios": "^1.6.0"
   },
   "scripts": {
     "start": "npx flowise start",
-    "install-deps": "npm install"
+    "install-deps": "npm install",
+    "monitor": "node zeabur-visual-monitor.js"
   }
 }

@@ -1,0 +1,6 @@
+@echo off
+echo 🔧 Fixing PowerShell execution policy...
+powershell -Command "Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser -Force"
+echo ✅ Fixed! Now installing dependencies...
+npm install
+echo 🚀 Ready to start Flowise!

@@ -12,7 +12,7 @@
    npx flowise start
    ```
 
-3. **Access Flowise:** http://localhost:3000
+3. **Access Flowise:** https://yourcloudagents.com
 
 4. **Import chatflow:**
    - Start with `claude_simple_chatflow.json` for basic functionality
