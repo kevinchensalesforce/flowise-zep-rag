@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  flowise:
+    build: .
+    container_name: flowise-app
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./prod/.env
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3000/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+# Add more services (e.g., db) here if needed
