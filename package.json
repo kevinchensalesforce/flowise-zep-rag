@@ -5,10 +5,13 @@
   "main": "index.js",
   "dependencies": {
     "@getzep/zep-cloud": "^3.1.0",
-    "dotenv": "^16.0.0"
+    "dotenv": "^16.0.0",
+    "flowise": "^2.0.0",
+    "airtable": "^0.12.0"
   },
   "scripts": {
-    "start": "npx flowise start",
-    "install-deps": "npm install"
+    "start": "flowise start",
+    "dev": "flowise start --dev",
+    "build": "npm install"
   }
 }

@@ -1,12 +1,14 @@
-FROM node:18-alpine
+FROM flowiseai/flowise:latest
 
-WORKDIR /app
+# Copy custom configurations
+COPY . /opt/flowise
 
-COPY package*.json ./
-RUN npm install
+# Set environment variables
+ENV NODE_ENV=production
+ENV PORT=3000
 
-COPY . .
-
+# Expose port
 EXPOSE 3000
 
-CMD ["npm", "start"]
+# Use Flowise's built-in start command
+CMD ["npm", "run", "start"]
