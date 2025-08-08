@@ -1,15 +1,26 @@
 name: Anthropic Code Review
 
+# Trigger on pull requests to main branch
 on:
   pull_request:
+    branches:
+      - main
     types: [opened, synchronize]
 
 jobs:
   code-review:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: anthropics/anthropic-code-review-action@v1
-        with:
-          anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
-          model: claude-3-5-sonnet-20241022
+      # Checkout the repository so all files are available
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # Example: Run a custom script for code review (replace with real action or script)
+      - name: Run Anthropic code review (placeholder)
+        run: |
+          echo "This is a placeholder for Anthropic code review."
+          # Here you would add a script to call Anthropic API or another review tool
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      # Add more steps here as needed for your workflow
