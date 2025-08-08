@@ -1,12 +1,4 @@
 FROM flowiseai/flowise:1.4.0
 
-WORKDIR /app
-
-COPY package*.json ./
-RUN npm install
-
-COPY . .
-
-EXPOSE 3000
-
-CMD ["npx", "flowise", "start"]
+# Use the official Flowise start command
+CMD ["npm", "run", "start"]

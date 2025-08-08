@@ -1,4 +1,5 @@
 @echo off
-echo Starting Zeabur API Monitor...
-node zeabur-api-monitor.js
+echo 🚀 Starting Enhanced Zeabur Visual Monitor...
+echo ═══════════════════════════════════════════════
+node zeabur-visual-monitor.js
 pause
